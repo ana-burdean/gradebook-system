@@ -28,7 +28,7 @@ How to Get it Running:
 Getting this up and running on your local machine is simple.
 
 1. Clone the Repo
-git clone https://github.com/YourUsername/gradebook.git
+git clone https://github.com/ana-burdean/gradebook-system.git
 cd gradebook
 
 2. Launch the Backend
