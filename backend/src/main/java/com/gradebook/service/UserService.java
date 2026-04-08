@@ -78,4 +78,12 @@ public class UserService implements UserDetailsService {
         users.removeIf(u -> u.getId().equals(id));
         fileService.writeToFile(FILE_NAME, users);
     }
+
+    public User findById(Long id) {
+        return getAllUsers().stream()
+                .filter(u -> u.getId().equals(id))
+                .findFirst()
+                .orElseThrow(() -> new UserNotFoundException("Student with ID " + id + " not found"));
+    }
+
 }
